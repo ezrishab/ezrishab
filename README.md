@@ -32,9 +32,12 @@ Patna, Bihar, India · Open to internships and entry-level IT roles
 
 | Project | What it is | Tech |
 |---|---|---|
-| [StreamFlix](https://github.com/ezrishab/streamflix-flutter) | Streaming app interface with home feed, content rows and detail screens | Flutter, Dart |
-| [Deskfolio](https://github.com/ezrishab/deskfolio) | Personal portfolio website | React, Vite |
-| [World Clock Dashboard](https://github.com/ezrishab/world-clock-dashboard) | Dashboard for viewing time across cities | Next.js, React, Tailwind CSS |
+| [BCA-Placement-Prep](https://github.com/ezrishab/BCA-Placement-Prep) | Core CS notes, SQL practice and interview revision for BCA/BTech students | DBMS, OS, OOP, SQL |
+| [DSA-in-Java](https://github.com/ezrishab/DSA-in-Java) | Data Structures & Algorithms practice with explanations and complexity analysis | Java |
+| [Campus-Library-System](https://github.com/ezrishab/Campus-Library-System) | Library system with book issue/return and late-fine calculation | Java, PostgreSQL |
+| [StreamFlix-Flutter](https://github.com/ezrishab/StreamFlix-Flutter) | Streaming app interface with home feed, content rows and detail screens | Flutter, Dart |
+| [Deskfolio](https://github.com/ezrishab/Deskfolio) | Personal portfolio website | React, Vite |
+| [World-Clock-Dashboard](https://github.com/ezrishab/World-Clock-Dashboard) | Dashboard for viewing time across cities | Next.js, React, Tailwind CSS |
 
 ## Certifications
 
