@@ -6,7 +6,7 @@
 
 Final-Year BCA Student, CIMAGE Professional College, Patna · Open to Internships & Entry-Level IT Roles
 
-[LinkedIn](https://www.linkedin.com/in/rishab-kumar-3b19a3458/) · [GitHub](https://github.com/ezrishab)
+[LinkedIn](https://www.linkedin.com/in/ezrishab/) · [GitHub](https://github.com/ezrishab)
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
@@ -64,6 +64,6 @@ Final-Year BCA Student, CIMAGE Professional College, Patna · Open to Internship
 
 <div align="center">
 
-Open to internships and entry-level IT opportunities — let's connect on [LinkedIn](https://www.linkedin.com/in/rishab-kumar-3b19a3458/).
+Open to internships and entry-level IT opportunities — let's connect on [LinkedIn](https://www.linkedin.com/in/ezrishab/).
 
 </div>
