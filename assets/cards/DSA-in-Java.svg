@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
+<rect width="400" height="220" rx="18" fill="#0d1117" stroke="#f0883e" stroke-width="3"/>
+<rect x="24" y="24" width="120" height="30" rx="15" fill="#f0883e"/>
+<text x="84" y="45" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#0d1117">10 PROBLEMS</text>
+<text x="24" y="105" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="800" fill="#e6edf3">DSA-in-Java</text>
+<text x="24" y="142" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#8b949e">Algorithms with explanations</text>
+<text x="24" y="168" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#8b949e">and complexity analysis</text>
+<text x="24" y="200" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#f0883e">by ezrishab</text></svg>
