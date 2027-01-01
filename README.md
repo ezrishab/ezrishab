@@ -1,13 +1,17 @@
+# Rishab Kumar (ezrishab) — Final-Year BCA Student, Flutter, Java & React Developer from Patna, India
+
+**Rishab Kumar** is a final-year BCA student at CIMAGE Professional College, Patna, building Flutter, Java and React projects. Find Rishab Kumar (ezrishab) on [GitHub](https://github.com/ezrishab), [LinkedIn](https://www.linkedin.com/in/ezrishab/), [Instagram](https://www.instagram.com/ezrishab/) and his [portfolio](https://ezrishab.github.io/Deskfolio/). Open to software developer internships in Patna, remote, and across India.
+
 <div align="center">
 
 <img src="./assets/hero.svg" width="100%" alt="Rishab Kumar — Final-Year BCA Student, Flutter, Java, React, DSA. CIMAGE Professional College, Patna. Open to Internships."/>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/ezrishab/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:rishabneo@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://ezrishab.github.io/Deskfolio/"><img src="https://img.shields.io/badge/Portfolio-3fb950?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<a href="https://github.com/ezrishab?tab=repositories"><img src="https://img.shields.io/badge/All%20Projects-161b22?style=for-the-badge&logo=github&logoColor=white" alt="All Projects"/></a>
+<a href="https://www.linkedin.com/in/ezrishab/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Rishab Kumar on LinkedIn"/></a>
+<a href="mailto:rishabneo@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Rishab Kumar"/></a>
+<a href="https://ezrishab.github.io/Deskfolio/"><img src="https://img.shields.io/badge/Portfolio-3fb950?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Rishab Kumar portfolio"/></a>
+<a href="https://github.com/ezrishab?tab=repositories"><img src="https://img.shields.io/badge/All%20Projects-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Rishab Kumar GitHub projects"/></a>
 
 </div>
 
@@ -65,7 +69,7 @@
 <a href="https://ezrishab.github.io/Deskfolio/"><img src="./assets/cards/Deskfolio.svg" width="32%" alt="Deskfolio (live)"/></a>
 <a href="https://ezrishab.github.io/World-Clock-Dashboard/"><img src="./assets/cards/World-Clock-Dashboard.svg" width="32%" alt="World-Clock-Dashboard (live)"/></a>
 
-<sub>Click a project to open it. Live sites: <a href="https://ezrishab.github.io/BCA-Placement-Prep/">BCA Placement Prep</a> · <a href="https://ezrishab.github.io/Deskfolio/">Deskfolio</a> · <a href="https://ezrishab.github.io/World-Clock-Dashboard/">World Clock Dashboard</a></sub>
+<sub>Click a project to open it. Live sites: <a href="https://ezrishab.github.io/BCA-Placement-Prep/">BCA Placement Prep</a> · <a href="https://ezrishab.github.io/Deskfolio/">Deskfolio</a> · <a href="https://ezrishab.github.io/World-Clock-Dashboard/">World Clock Dashboard</a> · <a href="https://ezrishab.github.io/swordsman-zoro/">swordsman-zoro</a></sub>
 
 </div>
 
@@ -76,6 +80,7 @@
 | [Campus-Library-System](https://github.com/ezrishab/Campus-Library-System) | Library system with book issue/return and late-fine calculation | Java, PostgreSQL |
 | [StreamFlix-Flutter](https://github.com/ezrishab/StreamFlix-Flutter) | Streaming app interface with home feed, content rows and detail screens | Flutter, Dart |
 | [Deskfolio](https://github.com/ezrishab/Deskfolio) | Personal portfolio website — [Live](https://ezrishab.github.io/Deskfolio/) | React, Vite |
+| [swordsman-zoro](https://github.com/ezrishab/swordsman-zoro) | Cinematic scroll-driven Zoro fan experience with frame animation and immersive audio — [Live](https://ezrishab.github.io/swordsman-zoro/) | HTML, CSS, JavaScript |
 | [World-Clock-Dashboard](https://github.com/ezrishab/World-Clock-Dashboard) | Real-time dashboard for 34 cities across 29 countries — [Live](https://ezrishab.github.io/World-Clock-Dashboard/) | Next.js, React, Tailwind CSS |
 
 ## Achievements
@@ -132,8 +137,8 @@
 
 Open to internships and entry-level IT opportunities — let's build something together.
 
-<a href="https://www.linkedin.com/in/ezrishab/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:rishabneo@gmail.com"><img src="https://img.shields.io/badge/rishabneo%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://ezrishab.github.io/Deskfolio/"><img src="https://img.shields.io/badge/Portfolio-3fb950?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/ezrishab/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Rishab Kumar on LinkedIn"/></a>
+<a href="mailto:rishabneo@gmail.com"><img src="https://img.shields.io/badge/rishabneo%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Rishab Kumar"/></a>
+<a href="https://ezrishab.github.io/Deskfolio/"><img src="https://img.shields.io/badge/Portfolio-3fb950?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Rishab Kumar portfolio"/></a>
 
 </div>
