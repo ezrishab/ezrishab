@@ -1,6 +1,6 @@
 # Rishab Kumar (ezrishab) — Final-Year BCA Student, Flutter, Java & React Developer from Patna, India
 
-**Rishab Kumar** is a final-year BCA student at CIMAGE Professional College, Patna, building Flutter, Java and React projects. Find Rishab Kumar (ezrishab) on [GitHub](https://github.com/ezrishab), [LinkedIn](https://www.linkedin.com/in/ezrishab/), [Instagram](https://www.instagram.com/ezrishab/) and his [portfolio](https://ezrishab.github.io/Deskfolio/). Open to software developer internships in Patna, remote, and across India.
+**Rishab Kumar** is a final-year BCA student at CIMAGE Professional College, Patna, building Flutter, Java and React projects. Find Rishab Kumar (ezrishab) on [GitHub](https://github.com/ezrishab), [LinkedIn](https://www.linkedin.com/in/ezrishab/), [Instagram](https://www.instagram.com/ezrishab/) his [website](https://ezrishab.github.io/) and his [portfolio](https://ezrishab.github.io/Deskfolio/). Open to software developer internships in Patna, remote, and across India.
 
 <div align="center">
 
