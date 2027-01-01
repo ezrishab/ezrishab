@@ -1,11 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset=".55" stop-color="#161b33"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
-<linearGradient id="t" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58a6ff"/><stop offset=".5" stop-color="#bc8cff"/><stop offset="1" stop-color="#3fb950"/></linearGradient></defs>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"><animate attributeName="stop-color" values="#0d1117;#161b33;#0d1117" dur="6s" repeatCount="indefinite"/></stop><stop offset=".55" stop-color="#161b33"><animate attributeName="stop-color" values="#161b33;#1f1145;#161b33" dur="6s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#0d1117"><animate attributeName="stop-color" values="#0d1117;#0b2a2a;#0d1117" dur="6s" repeatCount="indefinite"/></stop></linearGradient>
+<linearGradient id="t" x1="0" y1="0" x2="1" y2="0"><animate attributeName="x1" values="0;.35;0" dur="5s" repeatCount="indefinite"/><animate attributeName="x2" values="1;1.35;1" dur="5s" repeatCount="indefinite"/><stop offset="0" stop-color="#58a6ff"/><stop offset=".5" stop-color="#bc8cff"/><stop offset="1" stop-color="#3fb950"/></linearGradient>
+<clipPath id="typeclip"><rect x="250" y="212" width="0" height="52"><animate attributeName="width" values="0;700;700;0" keyTimes="0;.45;.88;1" dur="6s" repeatCount="indefinite"/></rect></clipPath></defs>
 <rect width="1200" height="340" fill="url(#g)"/>
 <circle cx="1050" cy="60" r="130" fill="#1f6feb" opacity=".18"><animate attributeName="r" values="120;145;120" dur="6s" repeatCount="indefinite"/></circle>
 <circle cx="120" cy="300" r="100" fill="#8957e5" opacity=".16"><animate attributeName="r" values="95;115;95" dur="7s" repeatCount="indefinite"/></circle>
 <text x="600" y="118" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="30" fill="#8b949e">Hi there, I am</text>
 <text x="600" y="192" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="76" font-weight="800" fill="url(#t)">Rishab Kumar</text>
-<text x="600" y="248" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="600" fill="#e6edf3">Final-Year BCA Student · Flutter · Java · React · DSA</text>
+<g clip-path="url(#typeclip)"><text x="600" y="248" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="600" fill="#e6edf3">Final-Year BCA Student · Flutter · Java · React · DSA</text></g>
+<rect x="948" y="222" width="4" height="32" fill="#58a6ff"><animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/></rect>
 <text x="600" y="292" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="22" fill="#8b949e">CIMAGE Professional College, Patna · Open to Internships</text>
 </svg>
