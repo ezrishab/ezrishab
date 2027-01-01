@@ -22,6 +22,10 @@
 
 ## Skills
 
+<div align="center">
+<img src="./assets/skill-tree.svg" width="100%" alt="Rishab Kumar skill tree"/>
+</div>
+
 **Mobile & Frontend**
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
@@ -92,7 +96,11 @@
 - **Deloitte Australia** Data Analytics Job Simulation — Forage
 - **MongoDB** badges and CIMAGE workshop certificates (AI, IoT, CompTIA, Web Development)
 
-## Currently
+## What I'm Up To
+
+<div align="center">
+<img src="./assets/daily-quests.svg" width="100%" alt="Rishab Kumar daily quests"/>
+</div>
 
 - Preparing for placements: DSA, DBMS, OOP and SQL revision
 - Improving my Flutter and web projects
@@ -101,6 +109,10 @@
 ## Contributions
 
 <div align="center">
+
+<img src="./assets/contributions.svg" width="100%" alt="Rishab Kumar contributions"/>
+
+<br/><br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=ezrishab&theme=tokyonight&hide_border=true" alt="GitHub streak stats"/>
 
@@ -113,6 +125,10 @@
 ## Contact
 
 <div align="center">
+
+<img src="./assets/contact.svg" width="100%" alt="Save point contact Rishab Kumar"/>
+
+<br/><br/>
 
 Open to internships and entry-level IT opportunities — let's build something together.
 
