@@ -1,6 +1,6 @@
 # Rishab Kumar (ezrishab) — Final-Year BCA Student, Flutter, Java & React Developer from Patna, India
 
-**Rishab Kumar** is a final-year BCA student at CIMAGE Professional College, Patna, building Flutter, Java and React projects. Find Rishab Kumar (ezrishab) on [GitHub](https://github.com/ezrishab), [LinkedIn](https://www.linkedin.com/in/ezrishab/), [Instagram](https://www.instagram.com/ezrishab/), his [website](https://ezrishab.github.io/) and his [portfolio](https://ezrishab.github.io/Deskfolio/). Open to software developer internships in Patna, remote, and across India.
+**Rishab Kumar** is a final-year BCA student at CIMAGE Professional College, Patna, building Flutter, Java and React projects. Find Rishab Kumar (ezrishab) on [GitHub](https://github.com/ezrishab), [LinkedIn](https://www.linkedin.com/in/ezrishab/), [Instagram](https://www.instagram.com/ezrishab/) and his [portfolio](https://ezrishab.github.io/Deskfolio/). Open to software developer internships in Patna, remote, and across India.
 
 <div align="center">
 
@@ -67,9 +67,9 @@
 <a href="https://github.com/ezrishab/Campus-Library-System"><img src="./assets/cards/Campus-Library-System.svg" width="32%" alt="Campus-Library-System"/></a>
 <a href="https://github.com/ezrishab/StreamFlix-Flutter"><img src="./assets/cards/StreamFlix-Flutter.svg" width="32%" alt="StreamFlix-Flutter"/></a>
 <a href="https://ezrishab.github.io/Deskfolio/"><img src="./assets/cards/Deskfolio.svg" width="32%" alt="Deskfolio (live)"/></a>
-<a href="https://ezrishab.github.io/World-Clock-Dashboard/"><img src="./assets/cards/World-Clock-Dashboard.svg" width="32%" alt="World-Clock-Dashboard (live)"/></a>
+<a href="https://ezrishab.github.io/ANALOG-CLOCK/"><img src="./assets/cards/ANALOG-CLOCK.svg" width="32%" alt="ANALOG-CLOCK (live)"/></a>
 
-<sub>Click a project to open it. Live sites: <a href="https://ezrishab.github.io/BCA-Placement-Prep/">BCA Placement Prep</a> · <a href="https://ezrishab.github.io/Deskfolio/">Deskfolio</a> · <a href="https://ezrishab.github.io/World-Clock-Dashboard/">World Clock Dashboard</a> · <a href="https://ezrishab.github.io/swordsman-zoro/">swordsman-zoro</a></sub>
+<sub>Click a project to open it. Live sites: <a href="https://ezrishab.github.io/BCA-Placement-Prep/">BCA Placement Prep</a> · <a href="https://ezrishab.github.io/Deskfolio/">Deskfolio</a> · <a href="https://ezrishab.github.io/ANALOG-CLOCK/">Analog Clock</a> · <a href="https://ezrishab.github.io/swordsman-zoro/">swordsman-zoro</a></sub>
 
 </div>
 
@@ -81,7 +81,7 @@
 | [StreamFlix-Flutter](https://github.com/ezrishab/StreamFlix-Flutter) | Streaming app interface with home feed, content rows and detail screens | Flutter, Dart |
 | [Deskfolio](https://github.com/ezrishab/Deskfolio) | Personal portfolio website — [Live](https://ezrishab.github.io/Deskfolio/) | React, Vite |
 | [swordsman-zoro](https://github.com/ezrishab/swordsman-zoro) | Cinematic scroll-driven Zoro fan experience with frame animation and immersive audio — [Live](https://ezrishab.github.io/swordsman-zoro/) | HTML, CSS, JavaScript |
-| [World-Clock-Dashboard](https://github.com/ezrishab/World-Clock-Dashboard) | Real-time dashboard for 34 cities across 29 countries — [Live](https://ezrishab.github.io/World-Clock-Dashboard/) | Next.js, React, Tailwind CSS |
+| [ANALOG-CLOCK](https://github.com/ezrishab/ANALOG-CLOCK) | Classic analog clock with smooth sweeping hands — [Live](https://ezrishab.github.io/ANALOG-CLOCK/) | HTML, CSS, JavaScript |
 
 ## Achievements
 
